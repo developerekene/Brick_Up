@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Brick Up</string>
+    <string name="arcade_subtitle">SYNTH PHYSICS BRICK-BREAKER</string>
+    <string name="nav_arcade">Arcade</string>
+    <string name="nav_designer">Designer</string>
+    <string name="nav_themes">Armory</string>
+    <string name="nav_records">Records</string>
+</resources>

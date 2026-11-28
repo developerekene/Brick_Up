@@ -1,0 +1,8 @@
+{
+  "name": "Brick Up",
+  "description": "Brick Up Arcade — a fast 60fps 2D physics brick-breaker featuring 10 campaign stages, power-ups, combo multipliers, procedural sound effects, unlockable paddle and ball themes, per-stage leaderboards, and a custom level designer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
